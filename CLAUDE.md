@@ -18,8 +18,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `amateur.html` - 计分页面
 
 ### Figma设计稿
-位置: `design/figma/`
-- 待添加
+- **Figma链接**: https://www.figma.com/design/MSY7L2qbpmHoBwjPHlmUfP/Golf-App?node-id=0-1&t=JKjrJSFogOrydJcp-1
+- **设计稿图片**: `design/figma/`
+  - `homepage.png` - 首页
+  - `selectcourse.png` - 选择球场
+  - `selectmode.png` - 选择模式
+  - `amateur.png` - 计分页面
 
 ### 设计风格
 - 深色主题 (背景色: #0F0F12)
@@ -40,7 +44,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 使用SwiftUI自适应布局，确保多机型兼容
 
 ### 重要约定
-- 等Figma设计稿准备好后再开始开发
 - 注重用户体验，目标用户为高消费人群
 
 ## 项目结构
