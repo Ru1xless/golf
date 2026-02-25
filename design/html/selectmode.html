@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golf Pro - Setup</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --bg-color: #0F0F12; --card-bg: #1C1C1E; --primary-green: #0A5C36; --accent-gold: #D4AF37; --text-white: #FFFFFF; --text-gray: #8E8E93; }
+        body { background-color: var(--bg-color); color: var(--text-white); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; margin: 0; padding: 20px; -webkit-font-smoothing: antialiased;}
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        
+        header { display: flex; align-items: center; margin-bottom: 40px; padding-top: 20px; }
+        .back-btn { color: var(--text-white); font-size: 22px; cursor: pointer; text-decoration: none; }
+        h1 { flex: 1; text-align: center; font-size: 18px; margin: 0; font-weight: 700; }
+
+        .mode-btn { background: var(--card-bg); border: 2px solid transparent; padding: 25px 20px; border-radius: 20px; margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between; text-decoration: none; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: all 0.2s;}
+        .mode-btn:active { transform: scale(0.98); border-color: var(--primary-green); }
+        .mode-title { font-size: 20px; font-weight: 800; margin-bottom: 8px; letter-spacing: 0.5px;}
+        .mode-desc { font-size: 14px; color: var(--text-gray); font-weight: 500; line-height: 1.4;}
+
+        .mode-btn-disabled { background: rgba(28, 28, 30, 0.5); border: 2px dashed rgba(255, 255, 255, 0.1); box-shadow: none; cursor: not-allowed; pointer-events: none; opacity: 0.6; }
+        .coming-soon-tag { background: rgba(255, 255, 255, 0.1); color: #bbb; font-size: 10px; padding: 3px 8px; border-radius: 6px; margin-left: 10px; vertical-align: middle; text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="select_course.html" class="back-btn"><i class="fa-solid fa-chevron-left"></i></a>
+        <h1>Start Round</h1>
+        <div style="width:22px;"></div>
+    </header>
+
+    <div style="text-align:center; margin-bottom: 50px;">
+        <h2 style="color:var(--primary-green); font-size: 32px; margin-bottom: 8px; font-weight: 800;">Sheshan Intl.</h2>
+        <p style="color:var(--text-gray); margin: 0; font-size: 15px; font-weight: 600;">Blue Tee • Par 72</p>
+    </div>
+
+    <div style="font-size: 12px; color:var(--text-gray); font-weight: 800; margin-bottom: 12px; letter-spacing: 1.5px; padding-left: 5px;">SELECT SCORING MODE</div>
+    
+    <a href="amateur.html" class="mode-btn">
+        <div>
+            <div class="mode-title">Amateur Mode</div>
+            <div class="mode-desc">Simple scoring.<br>Fast & easy for casual rounds.</div>
+        </div>
+        <i class="fa-solid fa-chevron-right" style="color:var(--text-gray); font-size: 20px;"></i>
+    </a>
+
+    <div class="mode-btn mode-btn-disabled">
+        <div>
+            <div class="mode-title" style="color:var(--text-gray);">
+                Pro Mode <span class="coming-soon-tag">Coming Soon</span>
+            </div>
+            <div class="mode-desc" style="color:rgba(142, 142, 147, 0.5);">Detailed stats tracking.<br>Fairways, GIR, Penalties & Putts.</div>
+        </div>
+        <i class="fa-solid fa-lock" style="color:rgba(142, 142, 147, 0.4); font-size: 20px;"></i>
+    </div>
+</body>
+</html>
